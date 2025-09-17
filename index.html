@@ -1,13 +1,50 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Weather app</title>
-    <!-- Don't forget to link the CSS file here! -->
-  </head>
-  <body>
-    <h1>Weather app</h1>
-  <!-- Don't forget to connect the JavaScript file -->
-  </body>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swingin in the rain</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo"></div>
+      <div class="favorites">
+        <button class="fav-city">Stockholm</button>
+        <button class="fav-city">Göteborg</button>
+        <button class="fav-city">Malmö</button>
+        <button class="fav-city">Umeå</button>
+        <button class="fav-city">Narvik</button>
+        <button class="fav-city">London</button>
+        <button class="fav-city">New York</button>
+        <button class="fav-city">Paris</button>
+
+      </div>
+    </nav>
+  </header>
+
+  <h1>Väder🌤️</h1>
+
+  <div class="app">
+    <div class="main">
+
+      <div class="search-container">
+        <input id="cityInput" type="text" placeholder="Sök din stad..." />
+        <button id="searchBtn" type="button">Visa prognos</button>
+        <button id="locBtn">Mitt väder</button>
+      </div>
+
+
+      <div id="weather" class="weather-container"></div>
+    </div>
+
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
 </html>
